@@ -1,4 +1,4 @@
-| Button Name |
+| Key Name |
 | ----- |
 | SPACE |
 | APOSTROPHE |
